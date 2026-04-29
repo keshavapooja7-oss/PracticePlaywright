@@ -1,0 +1,22 @@
+{
+  "name": "practiceplaywright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/keshavapooja7-oss/PracticePlaywright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/keshavapooja7-oss/PracticePlaywright/issues"
+  },
+  "homepage": "https://github.com/keshavapooja7-oss/PracticePlaywright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  }
+}
